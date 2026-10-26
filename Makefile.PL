@@ -22,8 +22,10 @@ WriteMakefile(
     },
     dist       => { COMPRESS => 'gzip -9f', SUFFIX => 'gz', },
     clean      => { FILES    => 'Test-Differences-*' },
-    META_MERGE => {
+    META_ADD => {
         license   => [ qw(artistic_1 gpl_1) ],
+},
+META_MERGE => {
         resources => {
             repository => 'https://github.com/DrHyde/Test-Differences',
             bugtracker => 'https://github.com/DrHyde/Test-Differences/issues',
